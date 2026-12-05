@@ -1,8 +1,14 @@
-# Mapping & Business Data Tools
+# Data Tools — Business Intelligence & Geospatial Prospecting
 
 [← Portfolio](../README.md) · [Français](#français) · [English](#english)
 
 ## Français
+
+Des outils d'aide à la décision commerciale combinant cartographie interactive, préparation de données et qualification de bases d'entreprises.
+
+**Valeur métier :** Cas d'usage : analyse territoriale, segmentation de marché, ciblage commercial B2B et visualisation de données géographiques. Le projet illustre la transformation de données brutes en informations exploitables pour organiser une prospection.
+
+### Réalisation & éléments techniques
 
 **État :** Outils et études documentés ; dépôts privés.
 
@@ -11,6 +17,12 @@ Expérimentations autour de la structuration de données géographiques et d'ent
 Démonstration prévue : carte et tableau utilisant uniquement des données fictives ou explicitement réutilisables. Aucun contact, fichier de prospection ni donnée commerciale confidentielle ne sera publié.
 
 ## English
+
+Business decision-support tools combining interactive mapping, data preparation and business database qualification.
+
+**Business value:** Use cases: territory analysis, market segmentation, B2B targeting and geospatial visualization. The work illustrates how raw data can be turned into actionable information for prospecting.
+
+### Implementation & technical evidence
 
 **Status:** Documented tools and studies; private repositories.
 
