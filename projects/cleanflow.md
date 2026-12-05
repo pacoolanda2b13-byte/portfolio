@@ -1,4 +1,4 @@
-# CleanFlow — Data Cleaning Automation
+# CleanFlow — CRM Data Cleaning & Automation
 
 [← Portfolio](../README.md) · [Français](#français) · [English](#english)
 
@@ -6,7 +6,7 @@
 
 **État :** Application en développement ; dépôt privé.
 
-CleanFlow répond aux problèmes de formats incohérents, valeurs manquantes et champs mal renseignés dans les fichiers CSV et Excel. Le code contient un pipeline de nettoyage, de normalisation et de journalisation, notamment du texte, des emails et des téléphones. Une interface Flask propose un tableau de bord et un historique ; un module de surveillance de dossiers est présent. Technologies : Python, Pandas, NumPy, Flask, OpenPyXL, PostgreSQL, Watchdog, Pytest.
+CleanFlow automatise le nettoyage et la fiabilisation des données CRM à partir de fichiers d’export CSV et Excel : bases de contacts, prospects et autres données métier. Il traite les formats incohérents, les valeurs manquantes, les champs mal renseignés et les doublons exacts. Le code contient un pipeline de nettoyage, de normalisation et de journalisation, notamment du texte, des emails et des téléphones. L’objectif est de préparer des données plus propres avant leur réimportation dans un CRM, une migration ou une opération de reporting. Aucune connexion directe à un CRM ni réimportation automatique n’est revendiquée. Une interface Flask propose un tableau de bord et un historique ; un module de surveillance de dossiers est présent. Technologies : Python, Pandas, NumPy, Flask, OpenPyXL, PostgreSQL, Watchdog, Pytest.
 
 Code, dépendances et fichier de tests observés. Aucun gain de temps ni volume traité en production n'est revendiqué. Démonstration prévue : données synthétiques avant/après, rapport des corrections et capture du tableau de bord.
 
@@ -14,6 +14,6 @@ Code, dépendances et fichier de tests observés. Aucun gain de temps ni volume 
 
 **Status:** Application in development; private repository.
 
-CleanFlow addresses inconsistent formats, missing values and poorly formatted fields in CSV and Excel files. The reviewed code contains a cleaning, normalization and logging pipeline for text, email addresses and phone numbers. A Flask interface provides a dashboard and history; a folder-monitoring module is present. Technologies: Python, Pandas, NumPy, Flask, OpenPyXL, PostgreSQL, Watchdog, Pytest.
+CleanFlow automates CRM data cleaning and quality improvement using CSV and Excel exports, including contact lists, leads and other business data. It addresses inconsistent formats, missing values, poorly formatted fields and exact duplicate rows. The reviewed code contains a cleaning, normalization and logging pipeline for text, email addresses and phone numbers. The goal is to prepare cleaner data for CRM reimport, migration or reporting. No direct CRM integration or automated reimport is claimed. A Flask interface provides a dashboard and history; a folder-monitoring module is present. Technologies: Python, Pandas, NumPy, Flask, OpenPyXL, PostgreSQL, Watchdog, Pytest.
 
 Pipeline code, dependencies and a test file were observed. No production throughput or time-saving claims are made. Planned demo: synthetic before/after dataset, correction report and dashboard screenshot.
