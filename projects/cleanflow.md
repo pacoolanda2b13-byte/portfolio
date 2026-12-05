@@ -1,8 +1,14 @@
-# CleanFlow — CRM Data Cleaning & Automation
+# CleanFlow — CRM Data Quality & Process Automation
 
 [← Portfolio](../README.md) · [Français](#français) · [English](#english)
 
 ## Français
+
+Un outil de Data Quality destiné à fiabiliser les bases de contacts et de prospects, faciliter les migrations CRM et préparer des données exploitables par les équipes commerciales, marketing et administratives.
+
+**Valeur métier :** Cas d'usage : hygiène des bases clients, préparation des exports avant import, dédoublonnage exact, normalisation des coordonnées et traçabilité des corrections. L'objectif est de réduire les opérations manuelles de préparation des données et de renforcer leur cohérence.
+
+### Réalisation & éléments techniques
 
 **État :** Application en développement ; dépôt privé.
 
@@ -11,6 +17,12 @@ CleanFlow automatise le nettoyage et la fiabilisation des données CRM à partir
 Code, dépendances et fichier de tests observés. Aucun gain de temps ni volume traité en production n'est revendiqué. Démonstration prévue : données synthétiques avant/après, rapport des corrections et capture du tableau de bord.
 
 ## English
+
+A data quality tool designed to improve contact and lead databases, support CRM migrations and prepare reliable data for sales, marketing and administrative teams.
+
+**Business value:** Use cases: customer data hygiene, pre-import preparation, exact deduplication, contact detail normalization and correction traceability. The goal is to reduce manual data preparation and improve consistency.
+
+### Implementation & technical evidence
 
 **Status:** Application in development; private repository.
 
