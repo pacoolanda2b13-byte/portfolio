@@ -1,6 +1,6 @@
 # Santolan Labs — Project Portfolio
 
-**AI-assisted software development · Data automation · Digital products**
+**AI orchestration · Business process automation · CRM data quality · Full-stack web development**
 
 [Français](#français) · [English](#english) · [GitHub profile](https://github.com/pacoolanda2b13-byte) · [Website](https://www.santolanlabs.fr/)
 
@@ -12,24 +12,24 @@ Ce portfolio rassemble une sélection de mes réalisations et expérimentations.
 
 | Projet | Objectif | État actuel |
 | --- | --- | --- |
-| [JARVIS](projects/jarvis.md) | Explorer la collaboration d'agents IA dans un espace de travail | En développement local ; non audité |
-| [SEO Office](projects/seo-office.md) | Coordonner des tâches SEO/GEO dans un cockpit 3D | Prototype structuré |
-| [SkyDive Pro](projects/skydive-pro.md) | Automatiser la postproduction de vidéos sportives | Prototype ; essais courts documentés |
-| [FishMap AI](projects/fishmap-ai.md) | Aider à préparer une session de pêche à partir de données | Conception et schéma SQL publics |
+| [JARVIS](projects/jarvis.md) | Orchestration multi-agents, productivité augmentée et collaboration humain–IA | En développement local |
+| [SEO Office](projects/seo-office.md) | Pilotage opérationnel SEO/GEO, coordination des agents et validation humaine | Prototype structuré |
+| [SkyDive Pro](projects/skydive-pro.md) | Industrialisation de la postproduction vidéo et traitement multimédia assisté par IA | Prototype ; essais courts documentés |
+| [FishMap AI](projects/fishmap-ai.md) | Intelligence géospatiale, scoring explicable et aide à la décision | Conception et schéma SQL publics |
 
 ### Données et automatisation
 
 | Projet | Objectif | État actuel |
 | --- | --- | --- |
-| [CleanFlow](projects/cleanflow.md) | Nettoyer et fiabiliser les données CRM (exports Excel et CSV) | Code et tests présents |
-| [Cartographie et traitement de données](projects/data-tools.md) | Structurer et visualiser des données géographiques et métiers | Outils et études documentés |
+| [CleanFlow](projects/cleanflow.md) | Data Quality CRM : dédoublonnage, normalisation et préparation des migrations | Code et tests présents |
+| [Cartographie et traitement de données](projects/data-tools.md) | Business Intelligence, analyse territoriale et qualification de données B2B | Outils et études documentés |
 
 ### Web et design
 
 | Projet | Objectif | État actuel |
 | --- | --- | --- |
-| [Réalisations web](projects/web-projects.md) | Sites vitrines, catalogue, hébergement touristique et réservation | Code structuré ; production à confirmer selon le projet |
-| [Training Sport](projects/training-sport.md) | Carnet d'entraînement adapté au mobile | Page web publique |
+| [Réalisations web](projects/web-projects.md) | Digitalisation des PME, génération de leads, SEO technique et développement full-stack | Code structuré ; production à confirmer selon le projet |
+| [Training Sport](projects/training-sport.md) | Digitalisation du suivi sportif et expérience utilisateur mobile | Page web publique |
 
 ### Ma méthode
 
@@ -47,24 +47,24 @@ This portfolio presents selected projects and experiments. I build with the assi
 
 | Project | Goal | Current status |
 | --- | --- | --- |
-| [JARVIS](projects/jarvis.md) | Explore AI agent collaboration in a workspace | Local development; not audited |
-| [SEO Office](projects/seo-office.md) | Coordinate SEO/GEO tasks in a 3D cockpit | Structured prototype |
-| [SkyDive Pro](projects/skydive-pro.md) | Automate sports video post-production | Prototype; documented short-video trials |
-| [FishMap AI](projects/fishmap-ai.md) | Support fishing session planning with data | Public design and SQL schema |
+| [JARVIS](projects/jarvis.md) | Multi-agent orchestration, augmented productivity and human–AI collaboration | In local development |
+| [SEO Office](projects/seo-office.md) | SEO/GEO workflow orchestration, mission tracking and human approval | Structured prototype |
+| [SkyDive Pro](projects/skydive-pro.md) | AI-assisted media processing and scalable video post-production | Prototype; documented short-video trials |
+| [FishMap AI](projects/fishmap-ai.md) | Geospatial intelligence, explainable scoring and decision support | Public design and SQL schema |
 
 ### Data and automation
 
 | Project | Goal | Current status |
 | --- | --- | --- |
-| [CleanFlow](projects/cleanflow.md) | Clean and improve CRM data quality (Excel and CSV exports) | Code and tests present |
-| [Mapping and data processing](projects/data-tools.md) | Structure and visualize geographic and business data | Documented tools and studies |
+| [CleanFlow](projects/cleanflow.md) | CRM data quality, deduplication, normalization and migration preparation | Code and tests present |
+| [Mapping and data processing](projects/data-tools.md) | Business intelligence, territory analysis and B2B data qualification | Documented tools and studies |
 
 ### Web and design
 
 | Project | Goal | Current status |
 | --- | --- | --- |
-| [Web projects](projects/web-projects.md) | Business websites, catalogues, hospitality and reservations | Structured code; production status varies |
-| [Training Sport](projects/training-sport.md) | Mobile-friendly training journal | Public web page |
+| [Web projects](projects/web-projects.md) | SME digitization, lead generation, technical SEO and full-stack development | Structured code; production status varies |
+| [Training Sport](projects/training-sport.md) | Digital training tracking and mobile-first user experience | Public web page |
 
 ### My approach
 
