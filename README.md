@@ -21,7 +21,7 @@ Ce portfolio rassemble une sélection de mes réalisations et expérimentations.
 
 | Projet | Objectif | État actuel |
 | --- | --- | --- |
-| [CleanFlow](projects/cleanflow.md) | Nettoyer et normaliser les fichiers Excel et CSV | Code et tests présents |
+| [CleanFlow](projects/cleanflow.md) | Nettoyer et fiabiliser les données CRM (exports Excel et CSV) | Code et tests présents |
 | [Cartographie et traitement de données](projects/data-tools.md) | Structurer et visualiser des données géographiques et métiers | Outils et études documentés |
 
 ### Web et design
@@ -56,7 +56,7 @@ This portfolio presents selected projects and experiments. I build with the assi
 
 | Project | Goal | Current status |
 | --- | --- | --- |
-| [CleanFlow](projects/cleanflow.md) | Clean and normalize Excel and CSV files | Code and tests present |
+| [CleanFlow](projects/cleanflow.md) | Clean and improve CRM data quality (Excel and CSV exports) | Code and tests present |
 | [Mapping and data processing](projects/data-tools.md) | Structure and visualize geographic and business data | Documented tools and studies |
 
 ### Web and design
